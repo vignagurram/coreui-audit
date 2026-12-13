@@ -1,298 +1,372 @@
-# CoreUI Free React Admin Template - Built for AI-Assisted Development [![Tweet](https://img.shields.io/twitter/url/http/shields.io.svg?style=social&logo=twitter)](https://twitter.com/intent/tweet?text=CoreUI%20-%20Free%React%204%20Admin%20Template%20&url=https://coreui.io&hashtags=bootstrap,admin,template,dashboard,panel,free,angular,react,vue)
+# CoreUI Design System Audit and Implementation
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
-[![@coreui coreui](https://img.shields.io/badge/@coreui%20-coreui-lightgrey.svg?style=flat-square)](https://github.com/coreui/coreui)
-[![npm package][npm-coreui-badge]][npm-coreui]
-[![NPM downloads][npm-coreui-download]][npm-coreui]
-[![@coreui react](https://img.shields.io/badge/@coreui%20-react-lightgrey.svg?style=flat-square)](https://github.com/coreui/react)
-[![npm package][npm-coreui-react-badge]][npm-coreui-react]
-[![NPM downloads][npm-coreui-react-download]][npm-coreui-react]  
+A dark-theme accessibility audit and design-system implementation based on the **CoreUI Free React Admin Template**. This project documents the original interface review, introduces reusable UI components and design tokens, and applies the updated design system to key application screens.
 
-[npm-coreui]: https://www.npmjs.com/package/@coreui/coreui
-[npm-coreui-badge]: https://img.shields.io/npm/v/@coreui/coreui.png?style=flat-square
-[npm-coreui-download]: https://img.shields.io/npm/dm/@coreui/coreui.svg?style=flat-square
-[npm-coreui-react]: https://www.npmjs.com/package/@coreui/react
-[npm-coreui-react-badge]: https://img.shields.io/npm/v/@coreui/react.png?style=flat-square
-[npm-coreui-react-download]: https://img.shields.io/npm/dm/@coreui/react.svg?style=flat-square
-[npm]: https://www.npmjs.com/package/@coreui/react
+**Repository:** https://github.com/vignagurram/coreui-audit  
+**Branch:** `day4-design-system`
 
-[![Bootstrap Admin Template](https://assets.coreui.io/products/coreui-free-bootstrap-admin-template-light-dark.webp)](https://coreui.io/product/free-react-admin-template/)
+---
 
-CoreUI is meant to be the UX game changer. Pure & transparent code is devoid of redundant components, so the app is light enough to offer ultimate user experience. This means mobile devices also, where the navigation is just as easy and intuitive as on a desktop or laptop. The CoreUI Layout API lets you customize your project for almost any device – be it Mobile, Web or WebApp – CoreUI covers them all!
+## 1. Project Overview
 
-## Table of Contents
+This project focuses on auditing and improving the CoreUI Free React Admin Template, a React-based admin dashboard.
 
-* [Versions](#versions)
-* [CoreUI PRO](#coreui-pro)
-* [CoreUI PRO React Admin Templates](#coreui-pro-react-admin-templates)
-* [Data Grid](#data-grid)
-* [Scheduler](#scheduler)
-* [Quick Start](#quick-start)
-* [Installation](#installation)
-* [Basic usage](#basic-usage)
-* [What's included](#whats-included)
-* [AI-Friendly Development](#ai-friendly-development)
-* [Documentation](#documentation)
-* [Components](#components)
-* [Versioning](#versioning)
-* [Creators](#creators)
-* [Community](#community)
-* [Support CoreUI Development](#support-coreui-development)
-* [Copyright and License](#copyright-and-license)
+The work includes an accessibility and UI review of the original Dashboard, Form Control, Tables, and Login screens. Based on the audit findings, a reusable dark-theme design system was developed and applied to the application.
 
-## Versions
+The project also introduces Users and Add User screens to demonstrate reusable table and form components in practical application workflows.
 
-* [CoreUI Free Bootstrap Admin Template](https://github.com/coreui/coreui-free-bootstrap-admin-template)
-* [CoreUI Free Angular Admin Template](https://github.com/coreui/coreui-free-angular-admin-template)
-* [CoreUI Free React.js Admin Template (Vite)](https://github.com/coreui/coreui-free-react-admin-template)
-* [CoreUI Free React.js Admin Template (Create React App)](https://github.com/coreui/coreui-free-react-admin-template-cra)
-* [CoreUI Free Vue.js Admin Template](https://github.com/coreui/coreui-free-vue-admin-template)
+## 2. Objectives
 
-## CoreUI PRO
+- Review the original interface for accessibility and usability issues.
+- Identify colour contrast, typography, spacing, and component consistency problems.
+- Record audit findings and supporting evidence.
+- Establish reusable design tokens and UI components.
+- Improve the consistency of the dark-theme interface.
+- Apply the design system to key application screens.
+- Validate the implementation using automated tests and build checks.
 
-* 💪  [CoreUI PRO Angular Admin Template](https://coreui.io/product/angular-dashboard-template/)
-* 💪  [CoreUI PRO Bootstrap Admin Template](https://coreui.io/product/bootstrap-dashboard-template/)
-* 💪  [CoreUI PRO Next.js Admin Template](https://coreui.io/product/next-js-dashboard-template/)
-* 💪  [CoreUI PRO React Admin Template](https://coreui.io/product/react-dashboard-template/)
-* 💪  [CoreUI PRO Vue Admin Template](https://coreui.io/product/vue-dashboard-template/)
+## 3. Features and Improvements
 
-## CoreUI PRO React Admin Templates
+### Accessibility and UI Audit
 
-| Default Theme | Light Theme |
-| --- | --- |
-| [![CoreUI PRO React Admin Template](https://coreui.io/images/templates/coreui_pro_default_light_dark.webp)](https://coreui.io/product/react-dashboard-template/?theme=default) | [![CoreUI PRO React Admin Template](https://coreui.io/images/templates/coreui_pro_light_light_dark.webp)](https://coreui.io/product/react-dashboard-template/?theme=light)|
+- Manual review of four original screens: Dashboard, Form Control, Tables, and Login.
+- Lighthouse accessibility checks.
+- axe DevTools accessibility checks.
+- Documentation of findings, priorities, and supporting screenshots.
 
-| Modern Theme | Bright Theme |
-| --- | --- |
-| [![CoreUI PRO React Admin Template](https://coreui.io/images/templates/coreui_pro_default_v3_light_dark.webp)](https://coreui.io/product/react-dashboard-template/?theme=modern) | [![CoreUI PRO React Admin Template](https://coreui.io/images/templates/coreui_pro_light_v3_light_dark.webp)](https://coreui.io/product/react-dashboard-template/?theme=bright)|
+### Design System
 
-## Data Grid
+- Centralised colour, typography, and spacing tokens.
+- Reusable buttons, inputs, cards, badges, and tables.
+- Consistent component states and interaction styling.
+- Shared design-system styles and documentation.
 
-CoreUI React Data Grid handles 100,000+ rows with sorting, filtering, virtualization, column pinning, inline editing and CSV export — using the same markup and stylesheet this template already uses.
+### Updated Application
 
-```bash
-npm install @coreui/react-data-grid
-```
+- Updated Dashboard interface.
+- Users management screen.
+- Add User form.
+- Updated Sign In screen.
+- Reusable components for consistent layouts and interactions.
 
-One license also covers JavaScript, Vue and Angular. It's a separate add-on, not part of CoreUI PRO.
+### Testing
 
-- [React Data Grid](https://coreui.io/data-grid/react/?src=readme-free-react)
-- [Documentation](https://coreui.io/data-grid/react/docs/getting-started/introduction/?src=readme-free-react)
+- Unit tests.
+- Visual regression tests.
+- Design-token contrast checks.
+- Production build verification.
 
-## Scheduler
+## 4. Design System
 
-CoreUI React Scheduler ships six views — day, week, month, agenda, resources, and timeline — with drag & drop, RFC 5545 recurrence, and DST-safe time handling, using the same markup and stylesheet this template already uses.
+The project uses a dark-theme design system with centralised design tokens.
 
-```bash
-npm install @coreui/react-scheduler
-```
+### Colour Palette
 
-One license also covers JavaScript, Vue and Angular. It's a separate add-on, not part of CoreUI PRO.
+| Token | Colour | Usage |
+|---|---|---|
+| Page Background | `#232B3A` | Main application background |
+| Card Background | `#2F3848` | Cards and panels |
+| Input Background | `#3E4653` | Form fields |
+| Primary | `#403F6C` | Primary actions |
+| Danger | `#9F2628` | Destructive actions |
+| Focus | `#A89ABF` | Focus indicators |
+| Primary Text | `#FFFFFF` | Main content |
+| Secondary Text | `#E0E5EC` | Supporting content |
+| Muted Text | `#D8DEE9` | Muted content |
+| Link | `#E0DEFF` | Links |
+| Border | `#8A96A8` | Component boundaries |
 
-- [React Scheduler](https://coreui.io/scheduler/react/?src=readme-free-react)
-- [Documentation](https://coreui.io/scheduler/react/docs/getting-started/introduction/?src=readme-free-react)
+### Typography
 
-## Quick Start
+- Font family: Roboto
+- Font sizes: 12, 14, 16, 18, 20, 24, 30, 36, and 48 px.
+- Font weights: 400, 500, 600, and 700.
 
-- [Download the latest release](https://github.com/coreui/coreui-free-react-admin-template/archive/refs/heads/main.zip)
-- Clone the repo: `git clone https://github.com/coreui/coreui-free-react-admin-template.git`
+### Spacing
 
-### Installation
+The spacing scale uses 4, 8, 12, 16, 20, 24, 32, 40, 48, and 64 px.
 
-``` bash
-$ npm install
-```
+### Components
 
-or
+The reusable component library includes:
 
-``` bash
-$ yarn install
-```
+- Buttons and icon buttons
+- Input fields, checkboxes, selects, and text areas
+- Cards and stat cards
+- Badges and alerts
+- Data tables
+- Page headers
+- Navigation and application shell components
+- Loading and empty states
+- Modal and progress components
 
-### Basic usage
+## 5. Project Structure
 
-``` bash
-# dev server with hot reload at http://localhost:3000
-$ npm start 
-```
-
-or 
-
-``` bash
-# dev server with hot reload at http://localhost:3000
-$ yarn start
-```
-
-Navigate to [http://localhost:3000](http://localhost:3000). The app will automatically reload if you change any of the source files.
-
-#### Build
-
-Run `build` to build the project. The build artifacts will be stored in the `build/` directory.
-
-```bash
-# build for production with minification
-$ npm run build
-```
-
-or
-
-```bash
-# build for production with minification
-$ yarn build
-```
-
-## What's included
-
-Within the download you'll find the following directories and files, logically grouping common assets and providing both compiled and minified variations. You'll see something like this:
-
-```
-coreui-free-react-admin-template
-├── public/          # static files
-│   ├── favicon.ico
-│   └── manifest.json
+```text
+coreui-audit/
 │
-├── src/             # project root
-│   ├── assets/      # images, icons, etc.
-│   ├── components/  # common components - header, footer, sidebar, etc.
-│   ├── layouts/     # layout containers
-│   ├── scss/        # scss styles
-│   ├── views/       # application views
-│   ├── _nav.jsx     # sidebar navigation config
-│   ├── App.jsx
-│   ├── index.jsx
-│   ├── routes.js    # routes config
-│   └── store.js     # template state example 
+├── .storybook/
+│   ├── main.js
+│   └── preview.jsx
 │
-├── index.html       # html template
-├── ...
+├── audit/
+│   ├── baseline/
+│   ├── day-2/
+│   ├── inventory/
+│   └── after/
+│
+├── docs/
+│
+├── public/
+│
+├── scripts/
+│   └── check-tokens.mjs
+│
+├── src/
+│   ├── app/
+│   │   └── Application utilities and data
+│   │
+│   ├── components/
+│   │   └── design-system/
+│   │
+│   ├── design-system/
+│   │   ├── components/
+│   │   ├── docs/
+│   │   ├── styles/
+│   │   └── index.js
+│   │
+│   ├── layout/
+│   ├── scss/
+│   └── views/
+│       ├── authentication/
+│       ├── dashboard/
+│       ├── forms/
+│       ├── components/
+│       ├── users/
+│       └── widgets/
+│
+├── tests/
+│   ├── e2e/
+│   ├── unit/
+│   └── fixtures/
+│
+├── Findings.xlsx
+├── APPLY.md
+├── inventory.ps1
 ├── package.json
-├── ...
-└── vite.config.mjs  # vite config
+├── package-lock.json
+├── playwright.config.mjs
+└── README.md
 ```
 
-## AI-Friendly Development
+## 6. Requirements
 
-This template is optimized for AI-assisted development with comprehensive context files and documentation:
+Before installing the project, ensure the following are available:
 
-### Context Files
-- **`.cursorrules`** - Comprehensive AI context file with project conventions, patterns, and guidelines for working with React, CoreUI, and the template architecture
-- **`ARCHITECTURE.md`** - Detailed technical documentation covering the project structure, component hierarchy, routing system, state management, and build pipeline
-- **`DEVELOPMENT.md`** - Practical developer guide with setup instructions, development workflows, code examples, and best practices
+- Node.js (use a version supported by the installed Vite version).
+- npm (included with Node.js).
+- Git.
+- A modern web browser such as Chrome or Edge.
+- A code editor such as Visual Studio Code.
 
-### Code Documentation
-- All React components include detailed JSDoc comments with parameter types and descriptions
-- Inline documentation explaining complex logic and patterns
-- PropTypes definitions for runtime type checking
+Check the installed versions:
 
-### Benefits for AI Coding Assistants
+```bash
+node -v
+npm -v
+git --version
+```
 
-When using AI coding assistants like Cursor, Claude Code, or GitHub Copilot, these context files help the AI to:
+## 7. Installation
 
-- **Understand the Stack**: Recognize that this is a React 19 application using CoreUI React components (not Tailwind CSS or other frameworks)
-- **Follow Patterns**: Generate code that matches the project's component structure and conventions
-- **Use Correct Components**: Suggest appropriate CoreUI React components from `@coreui/react`
-- **Maintain Code Style**: Follow ESLint and Prettier rules automatically
-- **Respect Architecture**: Work within the established routing, state management, and styling patterns
+### Clone the repository
 
-Simply open the project in your AI-enabled IDE, and the assistant will automatically have context about the React architecture, CoreUI React component usage, development workflows, and coding standards.
+```bash
+git clone --branch day4-design-system https://github.com/vignagurram/coreui-audit.git
+```
 
-## Documentation
+### Navigate to the project folder
 
-The documentation for the CoreUI Admin Template is hosted at our website [CoreUI for React](https://coreui.io/react/docs/templates/installation/)
+```bash
+cd coreui-audit
+```
 
-## Components
+### Install dependencies
 
-CoreUI React.js Admin Templates are built on top of CoreUI and CoreUI PRO UI components libraries, including all of these components.
+```bash
+npm ci
+```
 
-- [React Accordion](https://coreui.io/react/docs/components/accordion/)
-- [React Alert](https://coreui.io/react/docs/components/alert/)
-- [React Autocomplete](https://coreui.io/react/docs/forms/autocomplete/) **PRO**
-- [React Avatar](https://coreui.io/react/docs/components/avatar/)
-- [React Badge](https://coreui.io/react/docs/components/badge/)
-- [React Breadcrumb](https://coreui.io/react/docs/components/breadcrumb/)
-- [React Button](https://coreui.io/react/docs/components/button/)
-- [React Button Group](https://coreui.io/react/docs/components/button-group/)
-- [React Callout](https://coreui.io/react/docs/components/callout/)
-- [React Card](https://coreui.io/react/docs/components/card/)
-- [React Carousel](https://coreui.io/react/docs/components/carousel/)
-- [React Checkbox](https://coreui.io/react/docs/forms/checkbox/)
-- [React Close Button](https://coreui.io/react/docs/components/close-button/)
-- [React Collapse](https://coreui.io/react/docs/components/collapse/)
-- [React Date Picker](https://coreui.io/react/docs/forms/date-picker/) **PRO**
-- [React Date Range Picker](https://coreui.io/react/docs/forms/date-range-picker/) **PRO**
-- [React Dropdown](https://coreui.io/react/docs/components/dropdown/)
-- [React Floating Labels](https://coreui.io/react/docs/forms/floating-labels/)
-- [React Footer](https://coreui.io/react/docs/components/footer/)
-- [React Header](https://coreui.io/react/docs/components/header/)
-- [React Image](https://coreui.io/react/docs/components/image/)
-- [React Input](https://coreui.io/react/docs/forms/input/)
-- [React Input Group](https://coreui.io/react/docs/forms/input-group/)
-- [React List Group](https://coreui.io/react/docs/components/list-group/)
-- [React Loading Button](https://coreui.io/react/docs/components/loading-button/) **PRO**
-- [React Modal](https://coreui.io/react/docs/components/modal/)
-- [React Multi Select](https://coreui.io/react/docs/forms/multi-select/) **PRO**
-- [React Navs & Tabs](https://coreui.io/react/docs/components/navs-tabs/)
-- [React Navbar](https://coreui.io/react/docs/components/navbar/)
-- [React Offcanvas](https://coreui.io/react/docs/components/offcanvas/)
-- [React One Time Password Input](https://coreui.io/react/docs/forms/one-time-password-input/) **PRO**
-- [React Pagination](https://coreui.io/react/docs/components/pagination/)
-- [React Password Input](https://coreui.io/react/docs/forms/password-input/) **PRO**
-- [React Placeholder](https://coreui.io/react/docs/components/placeholder/)
-- [React Popover](https://coreui.io/react/docs/components/popover/)
-- [React Progress](https://coreui.io/react/docs/components/progress/)
-- [React Radio](https://coreui.io/react/docs/forms/radio/)
-- [React Range](https://coreui.io/react/docs/forms/range/)
-- [React Range Slider](https://coreui.io/react/docs/forms/range-slider/) **PRO**
-- [React Rating](https://coreui.io/react/docs/forms/rating/)
-- [React Select](https://coreui.io/react/docs/forms/select/)
-- [React Sidebar](https://coreui.io/react/docs/components/sidebar/)
-- [React Smart Pagination](https://coreui.io/react/docs/components/smart-pagination/) **PRO**
-- [React Smart Table](https://coreui.io/react/docs/components/smart-table/) **PRO**
-- [React Spinner](https://coreui.io/react/docs/components/spinner/)
-- [React Stepper](https://coreui.io/react/docs/forms/stepper/) **PRO**
-- [React Switch](https://coreui.io/react/docs/forms/switch/)
-- [React Table](https://coreui.io/react/docs/components/table/)
-- [React Textarea](https://coreui.io/react/docs/forms/textarea/)
-- [React Time Picker](https://coreui.io/react/docs/forms/time-picker/) **PRO**
-- [React Toast](https://coreui.io/react/docs/components/toast/)
-- [React Tooltip](https://coreui.io/react/docs/components/tooltip/)
+`npm ci` installs the dependencies recorded in `package-lock.json` and provides a reproducible installation.
 
-## Versioning
+## 8. Configuration
 
-For transparency into our release cycle and in striving to maintain backward compatibility, CoreUI Free Admin Template is maintained under [the Semantic Versioning guidelines](http://semver.org/).
+The project uses configuration files for application tooling and testing.
 
-See [the Releases section of our project](https://github.com/coreui/coreui-free-react-admin-template/releases) for changelogs for each release version.
+Important files include:
 
-## Creators
+- `package.json` – project metadata, dependencies, and npm scripts.
+- `vite.config.mjs` – Vite development and build configuration.
+- `eslint.config.mjs` – ESLint configuration.
+- `playwright.config.mjs` – Playwright end-to-end test configuration.
+- `.storybook/main.js` – Storybook configuration.
+- `src/scss/_design-tokens.scss` – centralised SCSS design tokens.
+- `src/design-system/styles/` – design-system styles and token definitions.
 
-**Łukasz Holeczek**
+The basic application setup does not require a separate database configuration.
 
-* <https://twitter.com/lukaszholeczek>
-* <https://github.com/mrholek>
+## 9. Running the Application
 
-**Andrzej Kopański**
+Start the development environment:
 
-* <https://github.com/xidedix>
+```bash
+npm run dev
+```
 
-**CoreUI Team**
+Open the local application URL displayed in the terminal.
 
-* <https://twitter.com/core_ui>
-* <https://github.com/coreui>
-* <https://github.com/orgs/coreui/people>
+The project also includes Storybook for viewing and developing reusable components. Use the Storybook script listed in `package.json` if you want to launch it separately.
 
-## Community
+To stop the development server, press:
 
-Get updates on CoreUI's development and chat with the project maintainers and community members.
+```text
+Ctrl + C
+```
 
-- Follow [@core_ui on Twitter](https://twitter.com/core_ui).
-- Read and subscribe to [CoreUI Blog](https://coreui.ui/blog/).
+## 10. Testing
 
-## Support CoreUI Development
+Run the available validation commands from the project root.
 
-CoreUI is an MIT-licensed open source project and is completely free to use. However, the amount of effort needed to maintain and develop new features for the project is not sustainable without proper financial backing. You can support development by buying the [CoreUI PRO](https://coreui.io/pricing/?framework=react&src=github-coreui-free-react-admin-template) or by becoming a sponsor via [Open Collective](https://opencollective.com/coreui/).
+### Lint
 
-## Copyright and License
+```bash
+npm run lint
+```
 
-copyright 2026 creativeLabs Łukasz Holeczek.   
+### Unit Tests
 
-Code released under [the MIT license](https://github.com/coreui/coreui-free-react-admin-template/blob/main/LICENSE).
+```bash
+npm test
+```
+
+### Design Token Contrast Check
+
+```bash
+npm run tokens:check
+```
+
+### Production Build
+
+```bash
+npm run build
+```
+
+### Visual Regression Tests
+
+To update visual snapshots:
+
+```bash
+npm run test:visual:update
+```
+
+Review generated screenshots before accepting updated snapshots.
+
+The recorded project test results include 23 passing unit tests, 5 passing visual tests, a successful production build, and 31 configured colour pairs checked with no reported contrast failures.
+
+**Accessibility note:** These results verify specific automated checks only. They do not establish complete WCAG compliance or accessibility certification.
+
+## 11. Troubleshooting
+
+### Dependencies fail to install
+
+Try a clean dependency installation:
+
+```bash
+npm ci
+```
+
+If the lockfile and package configuration are out of sync, review the changes before regenerating the lockfile.
+
+### Application does not start
+
+- Confirm that you are inside the project directory.
+- Check the Node.js and npm versions.
+- Confirm that dependency installation completed successfully.
+- Check whether the development port is already in use.
+- Review the terminal output for errors.
+
+### Port is already in use
+
+Stop the process using the port or use the alternative local URL provided by Vite.
+
+### Tests fail
+
+- Confirm dependencies are installed.
+- Check the terminal output for the failing test.
+- For Playwright browser errors, install the required browser:
+
+```bash
+npx playwright install chromium
+```
+
+### Formatting errors
+
+Run Prettier on the affected files or use the formatting command configured in `package.json`.
+
+### Production build fails
+
+Run:
+
+```bash
+npm run build
+```
+
+Review the first reported error and resolve it before trying again.
+
+## 12. Uninstallation
+
+To remove the project from your computer:
+
+1. Stop any running development or test servers using `Ctrl + C`.
+2. Close terminals opened inside the project.
+3. Delete the local `coreui-audit` project folder.
+
+On Windows PowerShell, from the parent directory:
+
+```powershell
+Remove-Item -Recurse -Force .\coreui-audit
+```
+
+This removes the local project copy only. It does not delete the GitHub repository.
+
+## 13. Known Limitations
+
+- The initial accessibility audit covers four original screens, not every screen or interaction in the template.
+- Automated accessibility tools cannot identify every accessibility issue.
+- Manual keyboard and screen-reader testing across browsers is still required.
+- Some chart and table accessibility details require additional verification.
+- Contrast checks cover configured colour pairs, not every possible rendered component and interaction state.
+- Visual regression tests compare screenshots against stored snapshots and do not independently establish accessibility.
+- Full WCAG compliance has not been claimed or certified.
+
+## 14. Credits and Licence
+
+### Credits
+
+This project is based on the **CoreUI Free React Admin Template**.
+
+Original project: https://github.com/coreui/coreui-free-react-admin-template
+
+The audit, design-system additions, reusable components, documentation, and implementation work were developed as part of this project.
+
+### Licence
+
+The original CoreUI template is distributed under the MIT Licence.
+
+Refer to the repository's `LICENSE` file for the applicable licence terms. Retain the original copyright and licence notices when redistributing the template or derivative work.
+
+---
+
+**Project:** CoreUI Design System Audit and Implementation  
+**Repository:** https://github.com/vignagurram/coreui-audit  
+**Branch:** `day4-design-system`
