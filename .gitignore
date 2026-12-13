@@ -28,3 +28,9 @@ yarn-error.log*
 /playwright-report
 /test-results
 /storybook-static
+
+# Local testing and release files
+coreui-clean-test/
+debug-storybook.log
+release/*.zip
+docs/release/*.mp4
