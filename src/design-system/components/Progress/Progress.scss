@@ -1,0 +1,26 @@
+.ds-progress {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-3);
+  min-width: 140px;
+}
+
+.ds-progress__track {
+  flex: 1;
+  height: 8px;
+  overflow: hidden;
+  border-radius: var(--ds-radius-full);
+  background: var(--ds-color-input-bg);
+}
+
+.ds-progress__fill {
+  height: 100%;
+  border-radius: var(--ds-radius-full);
+  background: var(--ds-color-accent);
+}
+
+.ds-progress__value {
+  min-width: 3.5ch;
+  font-size: var(--ds-font-size-sm);
+  text-align: right;
+}

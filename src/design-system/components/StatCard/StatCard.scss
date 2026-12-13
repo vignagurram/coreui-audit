@@ -1,0 +1,31 @@
+.ds-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--ds-space-6);
+}
+
+.ds-root .ds-stat {
+  padding: var(--ds-card-padding);
+  border: 1px solid var(--ds-color-input-bg);
+  border-radius: var(--ds-card-radius);
+  background: var(--ds-color-card-bg);
+}
+
+.ds-stat__label {
+  font-size: var(--ds-font-size-sm);
+  font-weight: var(--ds-font-weight-medium);
+  color: var(--ds-color-text-secondary);
+}
+
+.ds-stat__value {
+  margin-top: var(--ds-space-2);
+  font-size: var(--ds-font-size-4xl);
+  font-weight: var(--ds-font-weight-bold);
+  line-height: var(--ds-line-height-tight);
+}
+
+.ds-stat__detail {
+  margin-top: var(--ds-space-2);
+  font-size: var(--ds-font-size-sm);
+  color: var(--ds-color-text-secondary);
+}

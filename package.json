@@ -1,7 +1,7 @@
 {
   "name": "@coreui/coreui-free-react-admin-template",
-  "version": "5.7.0",
-  "description": "CoreUI Free React Admin Template",
+  "version": "1.0.0",
+  "description": "Admin Console: the CoreUI Free React Admin Template with the Cehpoint design system applied to four screens",
   "homepage": ".",
   "bugs": {
     "url": "https://github.com/coreui/coreui-free-react-admin-template/issues"
@@ -16,7 +16,17 @@
     "build": "vite build",
     "lint": "eslint",
     "serve": "vite preview",
-    "start": "vite"
+    "start": "vite",
+    "dev": "concurrently -k -n app,docs -c cyan,magenta \"npm:start\" \"npm:docs\"",
+    "docs": "storybook dev -p 6006 --ci",
+    "docs:build": "storybook build -o storybook-static",
+    "format": "prettier --write \"src/**/*.{js,jsx,mjs,scss,json}\" \"tests/**/*.mjs\" \"scripts/*.mjs\" \".storybook/*\" \"playwright.config.mjs\" \"eslint.config.mjs\"",
+    "tokens:check": "node scripts/check-tokens.mjs",
+    "test": "node --test tests/unit/format.test.mjs tests/unit/csv.test.mjs tests/unit/usersImport.test.mjs tests/unit/version.test.mjs",
+    "test:setup": "playwright install chromium",
+    "test:e2e": "playwright test",
+    "test:visual:update": "playwright test visual.spec.mjs --update-snapshots",
+    "check": "npm run lint && npm run tokens:check && npm test && npm run test:e2e"
   },
   "dependencies": {
     "@coreui/chartjs": "^4.2.0",
@@ -26,6 +36,7 @@
     "@coreui/react": "^5.13.0",
     "@coreui/react-chartjs": "^3.0.0",
     "@coreui/utils": "^2.0.2",
+    "@fontsource/roboto": "^5.2.0",
     "@popperjs/core": "^2.11.8",
     "chart.js": "^4.5.1",
     "classnames": "^2.5.1",
@@ -39,8 +50,14 @@
     "simplebar-react": "^3.3.2"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "^1.55.0",
+    "@storybook/addon-a11y": "^10.6.0",
+    "@storybook/addon-docs": "^10.6.0",
+    "@storybook/react-vite": "^10.6.0",
     "@vitejs/plugin-react": "^6.1.1",
     "autoprefixer": "^10.6.1",
+    "concurrently": "^9.0.0",
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.6",
@@ -50,6 +67,7 @@
     "postcss": "^8.5.28",
     "prettier": "3.9.9",
     "sass": "^1.105.0",
+    "storybook": "^10.6.0",
     "vite": "^8.3.0"
   }
 }

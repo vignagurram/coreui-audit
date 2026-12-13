@@ -1,0 +1,23 @@
+.ds-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--ds-space-1) var(--ds-space-2);
+  border: 1px solid var(--ds-color-border);
+  border-radius: var(--ds-radius-sm);
+  background: var(--ds-color-input-bg);
+  color: var(--ds-color-text-primary);
+  font-size: var(--ds-font-size-xs);
+  font-weight: var(--ds-font-weight-bold);
+  line-height: var(--ds-line-height-tight);
+  white-space: nowrap;
+}
+
+.ds-badge--primary {
+  border-color: var(--ds-color-focus);
+  background: var(--ds-color-primary);
+}
+
+.ds-badge--danger {
+  border-color: var(--ds-color-danger-text);
+  background: var(--ds-color-danger);
+}

@@ -1,0 +1,107 @@
+.ds-root .ds-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ds-space-2);
+  min-height: var(--ds-button-height-md);
+  padding: 0 var(--ds-space-4);
+  border: 1px solid transparent;
+  border-radius: var(--ds-button-radius);
+  background: transparent;
+  color: var(--ds-color-text-primary);
+  font-family: inherit;
+  font-size: var(--ds-button-font-size);
+  font-weight: var(--ds-font-weight-medium);
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.ds-root .ds-btn--sm {
+  min-height: var(--ds-button-height-sm);
+  padding: 0 var(--ds-space-3);
+}
+
+.ds-root .ds-btn--lg {
+  min-height: var(--ds-button-height-lg);
+  padding: 0 var(--ds-space-6);
+}
+
+.ds-root .ds-btn--block {
+  display: flex;
+  width: 100%;
+}
+
+/* Filled variants get a light outline of their own hue so the shape is visible on dark surfaces. */
+.ds-root .ds-btn--primary {
+  background: var(--ds-color-primary);
+  border-color: var(--ds-color-focus);
+}
+
+.ds-root .ds-btn--primary:hover {
+  background: var(--ds-color-primary-hover);
+}
+
+.ds-root .ds-btn--secondary {
+  border-color: var(--ds-color-border);
+}
+
+.ds-root .ds-btn--secondary:hover {
+  background: var(--ds-color-surface-hover);
+}
+
+.ds-root .ds-btn--danger {
+  background: var(--ds-color-danger);
+  border-color: var(--ds-color-danger-text);
+}
+
+.ds-root .ds-btn--danger:hover {
+  background: var(--ds-color-danger-hover);
+}
+
+.ds-root .ds-btn--ghost {
+  color: var(--ds-color-link);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.ds-root .ds-btn--ghost:hover {
+  background: var(--ds-color-surface-hover);
+}
+
+.ds-root .ds-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ds-root .ds-btn--icon {
+  width: var(--ds-button-height-md);
+  padding: 0;
+}
+
+.ds-root .ds-btn--icon.ds-btn--sm {
+  width: var(--ds-button-height-sm);
+}
+
+.ds-root .ds-btn--icon.ds-btn--lg {
+  width: var(--ds-button-height-lg);
+}
+
+.ds-btn__spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid currentcolor;
+  border-right-color: transparent;
+  border-radius: var(--ds-radius-full);
+  animation: ds-spin 0.7s linear infinite;
+}
+
+@keyframes ds-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

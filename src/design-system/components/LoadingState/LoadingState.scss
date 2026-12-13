@@ -1,0 +1,17 @@
+.ds-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ds-space-3);
+  padding: var(--ds-space-12);
+  color: var(--ds-color-text-secondary);
+}
+
+.ds-loading__spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid currentcolor;
+  border-right-color: transparent;
+  border-radius: var(--ds-radius-full);
+  animation: ds-spin 0.7s linear infinite;
+}

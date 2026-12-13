@@ -1,0 +1,79 @@
+@use 'tokens' as *;
+
+:root {
+  /* Typography */
+  --ds-font-family: #{$font-family-base};
+  --ds-font-size-xs: #{$font-size-xs};
+  --ds-font-size-sm: #{$font-size-sm};
+  --ds-font-size-base: #{$font-size-base};
+  --ds-font-size-lg: #{$font-size-lg};
+  --ds-font-size-xl: #{$font-size-xl};
+  --ds-font-size-2xl: #{$font-size-2xl};
+  --ds-font-size-3xl: #{$font-size-3xl};
+  --ds-font-size-4xl: #{$font-size-4xl};
+  --ds-font-size-5xl: #{$font-size-5xl};
+  --ds-font-weight-regular: #{$font-weight-regular};
+  --ds-font-weight-medium: #{$font-weight-medium};
+  --ds-font-weight-semibold: #{$font-weight-semibold};
+  --ds-font-weight-bold: #{$font-weight-bold};
+  --ds-line-height-tight: #{$line-height-tight};
+  --ds-line-height-normal: #{$line-height-normal};
+  --ds-line-height-relaxed: #{$line-height-relaxed};
+
+  /* Colours */
+  --ds-color-page-bg: #{$color-page-bg};
+  --ds-color-card-bg: #{$color-card-bg};
+  --ds-color-input-bg: #{$color-input-bg};
+  --ds-color-primary: #{$color-primary};
+  --ds-color-primary-hover: #{$color-primary-hover};
+  --ds-color-danger: #{$color-danger};
+  --ds-color-danger-hover: #{$color-danger-hover};
+  --ds-color-danger-text: #{$color-danger-text};
+  --ds-color-focus: #{$color-focus};
+  --ds-color-accent: #{$color-accent};
+  --ds-color-text-primary: #{$color-text-primary};
+  --ds-color-text-secondary: #{$color-text-secondary};
+  --ds-color-text-muted: #{$color-text-muted};
+  --ds-color-link: #{$color-link};
+  --ds-color-border: #{$color-border};
+  --ds-color-surface-hover: #{$color-surface-hover};
+
+  /* Spacing */
+  --ds-space-1: #{$spacing-1};
+  --ds-space-2: #{$spacing-2};
+  --ds-space-3: #{$spacing-3};
+  --ds-space-4: #{$spacing-4};
+  --ds-space-5: #{$spacing-5};
+  --ds-space-6: #{$spacing-6};
+  --ds-space-8: #{$spacing-8};
+  --ds-space-10: #{$spacing-10};
+  --ds-space-12: #{$spacing-12};
+  --ds-space-16: #{$spacing-16};
+
+  /* Radius */
+  --ds-radius-sm: #{$radius-sm};
+  --ds-radius-md: #{$radius-md};
+  --ds-radius-lg: #{$radius-lg};
+  --ds-radius-xl: #{$radius-xl};
+  --ds-radius-full: #{$radius-full};
+
+  /* Components */
+  --ds-button-height-sm: #{$button-height-sm};
+  --ds-button-height-md: #{$button-height-md};
+  --ds-button-height-lg: #{$button-height-lg};
+  --ds-button-radius: #{$button-radius};
+  --ds-button-font-size: #{$button-font-size};
+  --ds-input-height: #{$input-height};
+  --ds-input-radius: #{$input-radius};
+  --ds-input-border-width: #{$input-border-width};
+  --ds-card-radius: #{$card-radius};
+  --ds-card-padding: #{$card-padding};
+  --ds-focus-width: #{$focus-outline-width};
+  --ds-focus-offset: #{$focus-outline-offset};
+
+  /* Layout */
+  --ds-sidebar-width: #{$layout-sidebar-width};
+  --ds-content-max: #{$layout-content-max};
+  --ds-form-max: #{$layout-form-max};
+  --ds-auth-max: #{$layout-auth-max};
+}

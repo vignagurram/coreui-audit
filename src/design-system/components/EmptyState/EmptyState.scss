@@ -1,0 +1,21 @@
+.ds-empty {
+  padding: var(--ds-space-10) var(--ds-space-6);
+  border: 1px dashed var(--ds-color-border);
+  border-radius: var(--ds-radius-md);
+  text-align: center;
+}
+
+.ds-empty__title {
+  font-size: var(--ds-font-size-xl);
+  font-weight: var(--ds-font-weight-semibold);
+}
+
+.ds-empty__body {
+  max-width: 50ch;
+  margin: var(--ds-space-2) auto 0;
+  color: var(--ds-color-text-secondary);
+}
+
+.ds-empty__action {
+  margin-top: var(--ds-space-6);
+}

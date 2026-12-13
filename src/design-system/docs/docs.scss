@@ -1,0 +1,72 @@
+/* Layout helpers used only by the documentation stories. */
+
+.ds-docs-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ds-space-4);
+}
+
+.ds-docs-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-6);
+  max-width: 640px;
+}
+
+.ds-docs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--ds-space-4);
+}
+
+.ds-docs-dodont {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--ds-space-6);
+}
+
+.ds-docs-dodont__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-3);
+  padding: var(--ds-space-4);
+  border: 2px solid var(--ds-color-focus);
+  border-radius: var(--ds-radius-md);
+}
+
+.ds-docs-dodont__item--dont {
+  border-color: var(--ds-color-danger-text);
+  border-style: dashed;
+}
+
+.ds-docs-dodont__label {
+  font-weight: var(--ds-font-weight-bold);
+}
+
+.ds-docs-dodont__example {
+  padding: var(--ds-space-4);
+  border-radius: var(--ds-radius-sm);
+  background: var(--ds-color-card-bg);
+}
+
+.ds-docs-swatch {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-2);
+  padding: var(--ds-space-3);
+  border: 1px solid var(--ds-color-input-bg);
+  border-radius: var(--ds-radius-md);
+  font-size: var(--ds-font-size-sm);
+}
+
+.ds-docs-swatch__chip {
+  height: 56px;
+  border: 1px solid var(--ds-color-border);
+  border-radius: var(--ds-radius-sm);
+}
+
+.ds-docs-bar {
+  height: 16px;
+  background: var(--ds-color-accent);
+}

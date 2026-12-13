@@ -1,0 +1,40 @@
+.ds-auth__main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ds-space-6);
+  padding: var(--ds-space-16) var(--ds-space-4);
+}
+
+.ds-auth__brand {
+  font-size: var(--ds-font-size-xl);
+  font-weight: var(--ds-font-weight-bold);
+}
+
+.ds-auth__card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-6);
+  width: 100%;
+  max-width: var(--ds-auth-max);
+  padding: var(--ds-space-8);
+  border: 1px solid var(--ds-color-input-bg);
+  border-radius: var(--ds-card-radius);
+  background: var(--ds-color-card-bg);
+}
+
+.ds-root .ds-auth__title {
+  font-size: var(--ds-font-size-3xl);
+  font-weight: var(--ds-font-weight-bold);
+  line-height: var(--ds-line-height-tight);
+}
+
+.ds-auth__description {
+  margin-top: var(--ds-space-2);
+  color: var(--ds-color-text-secondary);
+}
+
+.ds-auth__footer {
+  color: var(--ds-color-text-secondary);
+  text-align: center;
+}

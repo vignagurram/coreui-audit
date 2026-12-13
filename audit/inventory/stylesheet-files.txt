@@ -1,0 +1,3 @@
+﻿C:\Users\spurt\Desktop\coreui-audit\src\scss\vendors\simplebar.scss
+C:\Users\spurt\Desktop\coreui-audit\src\scss\examples.scss
+C:\Users\spurt\Desktop\coreui-audit\src\scss\style.scss

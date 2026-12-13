@@ -1,0 +1,281 @@
+﻿
+src\assets\brand\linkedin-badge.jsx:1:export const linkedinBadge = [
+src\components\header\AppHeaderDropdown.jsx:4:  CBadge,
+src\components\header\AppHeaderDropdown.jsx:38:          <CBadge color="info" className="ms-2">
+src\components\header\AppHeaderDropdown.jsx:40:          </CBadge>
+src\components\header\AppHeaderDropdown.jsx:45:          <CBadge color="success" className="ms-2">
+src\components\header\AppHeaderDropdown.jsx:47:          </CBadge>
+src\components\header\AppHeaderDropdown.jsx:52:          <CBadge color="danger" className="ms-2">
+src\components\header\AppHeaderDropdown.jsx:54:          </CBadge>
+src\components\header\AppHeaderDropdown.jsx:59:          <CBadge color="warning" className="ms-2">
+src\components\header\AppHeaderDropdown.jsx:61:          </CBadge>
+src\components\header\AppHeaderDropdown.jsx:75:          <CBadge color="secondary" className="ms-2">
+src\components\header\AppHeaderDropdown.jsx:77:          </CBadge>
+src\components\header\AppHeaderDropdown.jsx:82:          <CBadge color="primary" className="ms-2">
+src\components\header\AppHeaderDropdown.jsx:84:          </CBadge>
+src\components\AppBreadcrumb.jsx:6:import { CBreadcrumb, CBreadcrumbItem } from '@coreui/react'
+src\components\AppBreadcrumb.jsx:8:const AppBreadcrumb = () => {
+src\components\AppBreadcrumb.jsx:16:  const getBreadcrumbs = (location) => {
+src\components\AppBreadcrumb.jsx:17:    const breadcrumbs = []
+src\components\AppBreadcrumb.jsx:22:        breadcrumbs.push({
+src\components\AppBreadcrumb.jsx:29:    return breadcrumbs
+src\components\AppBreadcrumb.jsx:32:  const breadcrumbs = getBreadcrumbs(currentLocation)
+src\components\AppBreadcrumb.jsx:35:    <CBreadcrumb className="my-0">
+src\components\AppBreadcrumb.jsx:36:      <CBreadcrumbItem href="/">Home</CBreadcrumbItem>
+src\components\AppBreadcrumb.jsx:37:      {breadcrumbs.map((breadcrumb, index) => {
+src\components\AppBreadcrumb.jsx:39:          <CBreadcrumbItem
+src\components\AppBreadcrumb.jsx:40:            {...(breadcrumb.active ? { active: true } : { href: 
+breadcrumb.pathname })}
+src\components\AppBreadcrumb.jsx:43:            {breadcrumb.name}
+src\components\AppBreadcrumb.jsx:44:          </CBreadcrumbItem>
+src\components\AppBreadcrumb.jsx:47:    </CBreadcrumb>
+src\components\AppBreadcrumb.jsx:51:export default React.memo(AppBreadcrumb)
+src\components\AppHeader.jsx:12: * - Breadcrumb navigation
+src\components\AppHeader.jsx:25:  CBadge,
+src\components\AppHeader.jsx:57:import { AppBreadcrumb } from './index'
+src\components\AppHeader.jsx:123:                <CBadge color="secondary" shape="rounded-pill">
+src\components\AppHeader.jsx:125:                </CBadge>
+src\components\AppHeader.jsx:133:                <CBadge color="secondary" shape="rounded-pill">
+src\components\AppHeader.jsx:135:                </CBadge>
+src\components\AppHeader.jsx:143:                <CBadge color="secondary" shape="rounded-pill">
+src\components\AppHeader.jsx:145:                </CBadge>
+src\components\AppHeader.jsx:218:        <AppBreadcrumb />
+src\components\AppSidebarNav.jsx:8:import { CBadge, CNavLink, CSidebarNav } from '@coreui/react'
+src\components\AppSidebarNav.jsx:11:  const navLink = (name, icon, badge, indent = false) => {
+src\components\AppSidebarNav.jsx:22:        {badge && (
+src\components\AppSidebarNav.jsx:23:          <CBadge color={badge.color} className="ms-auto" 
+size="sm">
+src\components\AppSidebarNav.jsx:24:            {badge.text}
+src\components\AppSidebarNav.jsx:25:          </CBadge>
+src\components\AppSidebarNav.jsx:32:    const { component, name, badge, icon, ...rest } = item
+src\components\AppSidebarNav.jsx:42:            {navLink(name, icon, badge, indent)}
+src\components\AppSidebarNav.jsx:45:          navLink(name, icon, badge, indent)
+src\components\DocsComponents.jsx:30:          className="btn btn-primary text-nowrap text-white"
+src\components\DocsComponents.jsx:39:          className="btn btn-danger text-nowrap text-white"
+src\components\DocsIcons.jsx:19:          className="btn btn-warning text-nowrap text-white"
+src\components\DocsLink.jsx:17:        className="card-header-action"
+src\components\index.js:1:import AppBreadcrumb from './AppBreadcrumb'
+src\components\index.js:13:  AppBreadcrumb,
+src\scss\examples.scss:27:    > .form-control {
+src\scss\examples.scss:28:      + .form-control {
+src\scss\examples.scss:59:    > .btn-group {
+src\scss\examples.scss:62:    > .btn-toolbar + .btn-toolbar {
+src\scss\style.scss:33:  .nav-link {
+src\views\components\badge\Badge.jsx:2:import { CButton, CCard, CCardBody, CCardHeader, CCol, 
+CBadge, CRow } from '@coreui/react'
+src\views\components\badge\Badge.jsx:5:const Badges = () => {
+src\views\components\badge\Badge.jsx:9:        <DocsComponents href="components/badge/" />
+src\views\components\badge\Badge.jsx:14:            <strong>React Badges</strong> 
+<small>Dismissing</small>
+src\views\components\badge\Badge.jsx:18:              Bootstrap badge scale to suit the size of the 
+parent element by using relative font
+src\views\components\badge\Badge.jsx:21:            <DocsExample href="components/badge">
+src\views\components\badge\Badge.jsx:23:                Example heading <CBadge 
+color="secondary">New</CBadge>
+src\views\components\badge\Badge.jsx:26:                Example heading <CBadge 
+color="secondary">New</CBadge>
+src\views\components\badge\Badge.jsx:29:                Example heading <CBadge 
+color="secondary">New</CBadge>
+src\views\components\badge\Badge.jsx:32:                Example heading <CBadge 
+color="secondary">New</CBadge>
+src\views\components\badge\Badge.jsx:35:                Example heading <CBadge 
+color="secondary">New</CBadge>
+src\views\components\badge\Badge.jsx:38:                Example heading <CBadge 
+color="secondary">New</CBadge>
+src\views\components\badge\Badge.jsx:42:              Badges can be used as part of links or 
+buttons to provide a counter.
+src\views\components\badge\Badge.jsx:44:            <DocsExample href="components/badge">
+src\views\components\badge\Badge.jsx:46:                Notifications <CBadge 
+color="secondary">4</CBadge>
+src\views\components\badge\Badge.jsx:50:              Remark that depending on how you use them, 
+badges may be complicated for users of
+src\views\components\badge\Badge.jsx:57:            <DocsExample href="components/badge">
+src\views\components\badge\Badge.jsx:59:                Profile <CBadge color="secondary">9</CBadge>
+src\views\components\badge\Badge.jsx:69:            <strong>React Badges</strong> <small>Contextual 
+variations</small>
+src\views\components\badge\Badge.jsx:74:              a badge.
+src\views\components\badge\Badge.jsx:76:            <DocsExample 
+href="components/badge#contextual-variations">
+src\views\components\badge\Badge.jsx:77:              <CBadge color="primary">primary</CBadge>
+src\views\components\badge\Badge.jsx:78:              <CBadge color="success">success</CBadge>
+src\views\components\badge\Badge.jsx:79:              <CBadge color="danger">danger</CBadge>
+src\views\components\badge\Badge.jsx:80:              <CBadge color="warning">warning</CBadge>
+src\views\components\badge\Badge.jsx:81:              <CBadge color="info">info</CBadge>
+src\views\components\badge\Badge.jsx:82:              <CBadge color="light">light</CBadge>
+src\views\components\badge\Badge.jsx:83:              <CBadge color="dark">dark</CBadge>
+src\views\components\badge\Badge.jsx:89:            <strong>React Badges</strong> <small>Pill 
+badges</small>
+src\views\components\badge\Badge.jsx:93:              Apply the 
+<code>shape=&#34;rounded-pill&#34;</code> prop to make badges rounded.
+src\views\components\badge\Badge.jsx:95:            <DocsExample 
+href="components/badge#pill-badges">
+src\views\components\badge\Badge.jsx:96:              <CBadge color="primary" shape="rounded-pill">
+src\views\components\badge\Badge.jsx:98:              </CBadge>
+src\views\components\badge\Badge.jsx:99:              <CBadge color="success" shape="rounded-pill">
+src\views\components\badge\Badge.jsx:101:              </CBadge>
+src\views\components\badge\Badge.jsx:102:              <CBadge color="danger" shape="rounded-pill">
+src\views\components\badge\Badge.jsx:104:              </CBadge>
+src\views\components\badge\Badge.jsx:105:              <CBadge color="warning" shape="rounded-pill">
+src\views\components\badge\Badge.jsx:107:              </CBadge>
+src\views\components\badge\Badge.jsx:108:              <CBadge color="info" shape="rounded-pill">
+src\views\components\badge\Badge.jsx:110:              </CBadge>
+src\views\components\badge\Badge.jsx:111:              <CBadge color="light" shape="rounded-pill">
+src\views\components\badge\Badge.jsx:113:              </CBadge>
+src\views\components\badge\Badge.jsx:114:              <CBadge color="dark" shape="rounded-pill">
+src\views\components\badge\Badge.jsx:116:              </CBadge>
+src\views\components\badge\Badge.jsx:125:export default Badges
+src\views\components\breadcrumb\Breadcrumb.jsx:3:  CBreadcrumb,
+src\views\components\breadcrumb\Breadcrumb.jsx:4:  CBreadcrumbItem,
+src\views\components\breadcrumb\Breadcrumb.jsx:14:const Breadcrumbs = () => {
+src\views\components\breadcrumb\Breadcrumb.jsx:18:        <DocsComponents 
+href="components/breadcrumb/" />
+src\views\components\breadcrumb\Breadcrumb.jsx:21:            <strong>React Breadcrumb</strong>
+src\views\components\breadcrumb\Breadcrumb.jsx:25:              The breadcrumb navigation provides 
+links back to each previous page the user navigated
+src\views\components\breadcrumb\Breadcrumb.jsx:39:            <DocsExample 
+href="components/breadcrumb">
+src\views\components\breadcrumb\Breadcrumb.jsx:40:              <CBreadcrumb>
+src\views\components\breadcrumb\Breadcrumb.jsx:41:                <CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:43:                </CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:44:                <CBreadcrumbItem 
+active>Library</CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:45:              </CBreadcrumb>
+src\views\components\breadcrumb\Breadcrumb.jsx:46:              <CBreadcrumb>
+src\views\components\breadcrumb\Breadcrumb.jsx:47:                <CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:49:                </CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:50:                <CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:52:                </CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:53:                <CBreadcrumbItem 
+active>Data</CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:54:              </CBreadcrumb>
+src\views\components\breadcrumb\Breadcrumb.jsx:55:              <CBreadcrumb>
+src\views\components\breadcrumb\Breadcrumb.jsx:56:                <CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:58:                </CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:59:                <CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:61:                </CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:62:                <CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:64:                </CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:65:                <CBreadcrumbItem 
+active>Bootstrap</CBreadcrumbItem>
+src\views\components\breadcrumb\Breadcrumb.jsx:66:              </CBreadcrumb>
+src\views\components\breadcrumb\Breadcrumb.jsx:75:export default Breadcrumbs
+src\views\components\button-group\ButtonGroup.jsx:320:                <CDropdown 
+variant="btn-group">
+src\views\components\button-group\ButtonGroup.jsx:360:                <CDropdown 
+variant="btn-group">
+src\views\components\button-group\ButtonGroup.jsx:372:                <CDropdown 
+variant="btn-group">
+src\views\components\button-group\ButtonGroup.jsx:382:                <CDropdown 
+variant="btn-group">
+src\views\components\button-group\ButtonGroup.jsx:392:                <CDropdown 
+variant="btn-group">
+src\views\components\cards\Cards.jsx:456:                  <CNav variant="tabs" 
+className="card-header-tabs">
+src\views\components\cards\Cards.jsx:486:                  <CNav variant="pills" 
+className="card-header-pills">
+src\views\components\dropdowns\Dropdowns.jsx:49:                    <CDropdown variant="btn-group" 
+key={index}>
+src\views\components\dropdowns\Dropdowns.jsx:87:                    <CDropdown variant="btn-group" 
+key={index}>
+src\views\components\dropdowns\Dropdowns.jsx:116:              <CDropdown variant="btn-group">
+src\views\components\dropdowns\Dropdowns.jsx:128:              <CDropdown variant="btn-group">
+src\views\components\dropdowns\Dropdowns.jsx:143:              <CDropdown variant="btn-group">
+src\views\components\dropdowns\Dropdowns.jsx:155:              <CDropdown variant="btn-group">
+src\views\components\dropdowns\Dropdowns.jsx:244:              <CDropdown variant="btn-group" 
+direction="dropup">
+src\views\components\dropdowns\Dropdowns.jsx:254:              <CDropdown variant="btn-group" 
+direction="dropup">
+src\views\components\dropdowns\Dropdowns.jsx:281:              <CDropdown variant="btn-group" 
+direction="dropend">
+src\views\components\dropdowns\Dropdowns.jsx:291:              <CDropdown variant="btn-group" 
+direction="dropend">
+src\views\components\dropdowns\Dropdowns.jsx:319:                <CDropdown variant="btn-group" 
+direction="dropstart">
+src\views\components\list-group\ListGroup.jsx:3:  CBadge,
+src\views\components\list-group\ListGroup.jsx:230:            <strong>React List Group</strong> 
+<small>With badges</small>
+src\views\components\list-group\ListGroup.jsx:234:              Add badges to any list group item 
+to show unread counts, activity, and more.
+src\views\components\list-group\ListGroup.jsx:236:            <DocsExample 
+href="components/list-group/#with-badges">
+src\views\components\list-group\ListGroup.jsx:240:                  <CBadge color="primary" 
+shape="rounded-pill">
+src\views\components\list-group\ListGroup.jsx:242:                  </CBadge>
+src\views\components\list-group\ListGroup.jsx:246:                  <CBadge color="primary" 
+shape="rounded-pill">
+src\views\components\list-group\ListGroup.jsx:248:                  </CBadge>
+src\views\components\list-group\ListGroup.jsx:252:                  <CBadge color="primary" 
+shape="rounded-pill">
+src\views\components\list-group\ListGroup.jsx:254:                  </CBadge>
+src\views\components\search-button\SearchButton.jsx:4:  CBadge,
+src\views\components\search-button\SearchButton.jsx:56:              <CBadge color="secondary" 
+shape="rounded-pill">
+src\views\components\search-button\SearchButton.jsx:58:              </CBadge>
+src\views\components\search-button\SearchButton.jsx:66:              <CBadge color="secondary" 
+shape="rounded-pill">
+src\views\components\search-button\SearchButton.jsx:68:              </CBadge>
+src\views\components\search-button\SearchButton.jsx:76:              <CBadge color="secondary" 
+shape="rounded-pill">
+src\views\components\search-button\SearchButton.jsx:78:              </CBadge>
+src\views\dashboard\Dashboard.jsx:50:import { linkedinBadge } from 'src/assets/brand/linkedin-badge'
+src\views\dashboard\Dashboard.jsx:85:    { title: 'LinkedIn', icon: linkedinBadge, percent: 8, 
+value: '27,319' },
+src\views\forms\checks-radios\ChecksRadios.jsx:284:                id="btn-check"
+src\views\forms\checks-radios\ChecksRadios.jsx:292:                id="btn-check-2"
+src\views\forms\checks-radios\ChecksRadios.jsx:301:                id="btn-check-3"
+src\views\forms\checks-radios\ChecksRadios.jsx:352:                  id="btn-check-outlined"
+src\views\forms\checks-radios\ChecksRadios.jsx:360:                  id="btn-check-2-outlined"
+src\views\forms\form-control\FormControl.jsx:20:        <DocsComponents href="forms/form-control/" 
+/>
+src\views\forms\form-control\FormControl.jsx:26:            <DocsExample href="forms/form-control">
+src\views\forms\form-control\FormControl.jsx:55:            <DocsExample 
+href="forms/form-control#sizing">
+src\views\forms\form-control\FormControl.jsx:89:            <DocsExample 
+href="forms/form-control#disabled">
+src\views\forms\form-control\FormControl.jsx:120:            <DocsExample 
+href="forms/form-control#readonly">
+src\views\forms\form-control\FormControl.jsx:202:            <DocsExample 
+href="forms/form-control#file-input">
+src\views\forms\form-control\FormControl.jsx:233:            <DocsExample 
+href="forms/form-control#color">
+src\views\forms\layout\Layout.jsx:201:              follow the size of 
+<code>.form-control-lg</code> and <code>.form-control-sm</code>.
+src\views\forms\layout\Layout.jsx:214:                    className="form-control form-control-sm"
+src\views\forms\layout\Layout.jsx:238:                    className="form-control form-control-lg"
+src\routes.js:9: * - name: Human-readable name for breadcrumbs
+src\routes.js:24:const Badges = React.lazy(() => import('./views/components/badge/Badge'))
+src\routes.js:25:const Breadcrumbs = React.lazy(() => 
+import('./views/components/breadcrumb/Breadcrumb'))
+src\routes.js:52:const FormControl = React.lazy(() => 
+import('./views/forms/form-control/FormControl'))
+src\routes.js:73: * @property {string} name - Display name for breadcrumbs and navigation
+src\routes.js:91:  { path: '/components/badge', name: 'Badge', element: Badges },
+src\routes.js:92:  { path: '/components/breadcrumb', name: 'Breadcrumb', element: Breadcrumbs },
+src\routes.js:116:  { path: '/forms/form-control', name: 'Form Control', element: FormControl },
+src\_nav.jsx:38: * @property {Object} [badge] - Optional badge configuration
+src\_nav.jsx:39: * @property {string} badge.color - Badge color (info, danger, success, etc.)
+src\_nav.jsx:40: * @property {string} badge.text - Badge text content
+src\_nav.jsx:80:    badge: {
+src\_nav.jsx:113:        name: 'Badge',
+src\_nav.jsx:114:        to: '/components/badge',
+src\_nav.jsx:118:        name: 'Breadcrumb',
+src\_nav.jsx:119:        to: '/components/breadcrumb',
+src\_nav.jsx:140:        badge: {
+src\_nav.jsx:189:        badge: {
+src\_nav.jsx:233:        badge: {
+src\_nav.jsx:247:        badge: {
+src\_nav.jsx:286:        badge: {
+src\_nav.jsx:307:        badge: {
+src\_nav.jsx:331:        badge: {
+src\_nav.jsx:340:        badge: {
+src\_nav.jsx:353:        to: '/forms/form-control',
+src\_nav.jsx:369:        badge: {
+src\_nav.jsx:383:        badge: {
+src\_nav.jsx:397:        badge: {
+src\_nav.jsx:416:        badge: {
+src\_nav.jsx:430:        badge: {
+src\_nav.jsx:449:        badge: {
+src\_nav.jsx:463:        badge: {
+src\_nav.jsx:507:    badge: {
+
+

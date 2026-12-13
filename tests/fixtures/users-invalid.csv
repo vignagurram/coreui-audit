@@ -1,0 +1,4 @@
+name,email,role,team,country,status,lastActive,storageUsed
+Broken Email,not-an-email,Editor,Design,Poland,Active,2026-12-02,41
+Bad Role,bad.role@example.com,Boss,Support,Canada,Invited,,0
+Fine Person,fine.person@example.com,Admin,Engineering,India,Active,2026-12-09,67

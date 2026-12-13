@@ -1,0 +1,9 @@
+.ds-root .ds-link {
+  color: var(--ds-color-link);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.ds-root .ds-link:hover {
+  background: var(--ds-color-surface-hover);
+}

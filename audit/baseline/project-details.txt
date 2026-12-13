@@ -1,0 +1,51 @@
+# Audit setup
+
+## Project
+- Name: CoreUI Free React Admin Template
+- Original repository: https://github.com/coreui/coreui-free-react-admin-template
+- Fork: https://github.com/vignagurram/coreui-audit/tree/main
+- Template version (package.json): 5.7.0
+- Baseline commit: 2609f5995035973e00c16ec723165a5fff87cceb, dated :2026-09-23
+- Baseline tag: v0.0.0-before
+
+## Licence
+- Licence: MIT
+- Source: LICENSE file in the repository root
+- Copyright line as written in the file: Permission is hereby granted, free of charge, to any person obtaining a copy
+- Verified on: 06 December 2026
+- Evidence: audit/baseline/license.png and audit/baseline/github-license.png
+
+## Environment
+- Operating system: VERSION 26H2
+- Node: v24.21.0   npm: 11.19.0
+- Browser for screenshots: Version 158.0.8127.8
+
+## Stack (from package.json)
+- Frontend framework: React ^19.3.0, React DOM ^19.3.0
+-UI component library: CoreUI React ^5.13.0, CoreUI ^5.9.0
+-Icons: CoreUI Icons ^3.1.0, CoreUI Icons React ^2.3.0
+-Charting: Chart.js ^4.5.1, CoreUI Chart.js ^4.2.0, CoreUI React Chart.js ^3.0.0
+-Styling: Sass ^1.105.0, Autoprefixer ^10.6.1, PostCSS ^8.5.28
+-Build tool: Vite ^8.3.0, Vite React Plugin ^6.1.1
+-Routing: React Router DOM ^7.18.
+-State management: Redux 5.0.1, React Redux ^9.3.0
+-Other UI utilities: Popper.js ^2.11.8, SimpleBar React ^3.3.2, Classnames ^2.5.1
+
+## Run
+- npm install
+- npm start
+- Opens at http://localhost:3000/
+
+## Audit scope
+- Colour mode: dark only. 
+- Screens in the audit: Dashboard, Charts, Widgets, Buttons, Tables, Form Control, Login, Register
+- Screens to rework: Dashboard, Tables, Form Control, Login
+
+## Status log
+Day 1:
+- Project cloned and dependencies installed.
+- Development server started successfully.
+- Key screens captured and reviewed.
+- Licence verification: pending.
+- CSS/component inventory: pending.
+- Production build verification: pending.

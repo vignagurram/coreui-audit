@@ -1,114 +1,97 @@
-import React from 'react'
-import { Link } from 'react-router-dom'
+import { useState } from 'react'
+import { Navigate, useNavigate } from 'react-router-dom'
 import {
-  CButton,
-  CCard,
-  CCardBody,
-  CCol,
-  CContainer,
-  CForm,
-  CFormCheck,
-  CFormInput,
-  CFormLabel,
-  CInputGroup,
-  CInputGroupText,
-  CRow,
-  CTooltip,
-} from '@coreui/react'
-import CIcon from '@coreui/icons-react'
-import { apple } from 'src/assets/brand/apple'
-import { google } from 'src/assets/brand/google'
-import { logo } from 'src/assets/brand/logo'
-import { eye } from 'src/assets/icons/eye'
+  Alert,
+  AuthLayout,
+  Button,
+  Form,
+  IconButton,
+  Input,
+  TextLink,
+} from '../../../design-system'
+import { APP_NAME } from '../../../app/appInfo.mjs'
+import { MIN_PASSWORD_LENGTH, isSignedIn, signIn } from '../../../app/auth.mjs'
+import { PATHS } from '../../../app/navigation.mjs'
+import { usePageTitle } from '../../../app/usePageTitle'
 
 const Login = () => {
+  usePageTitle('Sign in')
+  const navigate = useNavigate()
+  const [email, setEmail] = useState('')
+  const [password, setPassword] = useState('')
+  const [showPassword, setShowPassword] = useState(false)
+  const [errors, setErrors] = useState({})
+
+  if (isSignedIn()) return <Navigate to={PATHS.dashboard} replace />
+
+  const handleSubmit = (event) => {
+    event.preventDefault()
+    const form = event.currentTarget
+    const { errors: found } = signIn(email, password)
+    if (Object.keys(found).length > 0) {
+      setErrors(found)
+      requestAnimationFrame(() => form.querySelector('[aria-invalid="true"]')?.focus())
+      return
+    }
+    navigate(PATHS.dashboard, { replace: true })
+  }
+
   return (
-    <div className="bg-body-tertiary min-vh-100 d-flex flex-row align-items-center">
-      <CContainer>
-        <CRow className="justify-content-center">
-          <CCol md={8} lg={6} xl={5}>
-            <div className="d-flex flex-column gap-4">
-              <div className="text-center">
-                <CIcon icon={logo} height={48} />
-              </div>
-              <CCard className="p-4">
-                <CCardBody className="d-flex flex-column gap-4">
-                  <h2 className="h5 text-center mb-0">Login to your account</h2>
-                  <CForm className="row gy-3">
-                    <CCol xs={12}>
-                      <CFormLabel htmlFor="email">Email address</CFormLabel>
-                      <CFormInput
-                        id="email"
-                        type="email"
-                        placeholder="your@email.com"
-                        autoComplete="email"
-                      />
-                    </CCol>
-                    <CCol xs={12}>
-                      <div className="d-flex justify-content-between">
-                        <CFormLabel htmlFor="password">Password</CFormLabel>
-                        <Link to="/authentication/reset-password">I forgot password</Link>
-                      </div>
-                      <CInputGroup>
-                        <CFormInput
-                          id="password"
-                          type="password"
-                          placeholder="Your password"
-                          autoComplete="current-password"
-                        />
-                        <CInputGroupText>
-                          <CTooltip content="Show password">
-                            <CButton
-                              type="button"
-                              color="link"
-                              className="p-0 link-secondary"
-                              aria-label="Show password"
-                            >
-                              <CIcon icon={eye} size="sm" />
-                            </CButton>
-                          </CTooltip>
-                        </CInputGroupText>
-                      </CInputGroup>
-                    </CCol>
-                    <CCol xs={12}>
-                      <CFormCheck id="rememberMe" label="Remember me on this device" />
-                    </CCol>
-                    <CCol xs={12}>
-                      <CButton color="primary" type="submit" className="w-100">
-                        Sign in
-                      </CButton>
-                    </CCol>
-                  </CForm>
-                  <div className="position-relative">
-                    <hr />
-                    <div className="position-absolute top-50 start-50 translate-middle bg-body px-2 text-body-tertiary text-uppercase small">
-                      or
-                    </div>
-                  </div>
-                  <CRow>
-                    <CCol>
-                      <CButton type="button" variant="outline" className="w-100">
-                        <CIcon icon={google} className="me-1" />
-                        Login with Google
-                      </CButton>
-                    </CCol>
-                    <CCol>
-                      <CButton type="button" variant="outline" className="w-100">
-                        <CIcon icon={apple} className="me-1" />
-                        Login with Apple
-                      </CButton>
-                    </CCol>
-                  </CRow>
-                </CCardBody>
-              </CCard>
-              <div className="text-center text-body-secondary">
-                Need an account? <Link to="/authentication/register">Sign up</Link>
-              </div>
-            </div>
-          </CCol>
-        </CRow>
-      </CContainer>
-    </div>
+    <AuthLayout
+      appName={APP_NAME}
+      title="Sign in"
+      description="Sign in to manage users and see how the product is doing."
+      footer={
+        <>
+          Need an account? <TextLink to={PATHS.register}>Create an account</TextLink>
+        </>
+      }
+    >
+      <Form onSubmit={handleSubmit}>
+        {errors.form ? (
+          <Alert variant="danger" title="You could not be signed in">
+            <p>{errors.form}</p>
+          </Alert>
+        ) : null}
+        <Input
+          label="Email address"
+          type="email"
+          autoComplete="email"
+          required
+          value={email}
+          onChange={(event) => setEmail(event.target.value)}
+          error={errors.email}
+        />
+        <Input
+          label="Password"
+          type={showPassword ? 'text' : 'password'}
+          autoComplete="current-password"
+          required
+          hint={`At least ${MIN_PASSWORD_LENGTH} characters.`}
+          value={password}
+          onChange={(event) => setPassword(event.target.value)}
+          error={errors.password}
+          suffix={
+            <IconButton
+              label="Show password"
+              icon={showPassword ? 'eye-off' : 'eye'}
+              aria-pressed={showPassword}
+              className="ds-input-group__button"
+              onClick={() => setShowPassword((current) => !current)}
+            />
+          }
+        />
+        <Button type="submit" size="lg" block>
+          Sign in
+        </Button>
+      </Form>
+      <Alert variant="info" title="Demo sign-in">
+        <p>
+          This build has no server. Any valid email address and a password of {MIN_PASSWORD_LENGTH}{' '}
+          or more characters signs you in.
+        </p>
+      </Alert>
+    </AuthLayout>
   )
 }
 

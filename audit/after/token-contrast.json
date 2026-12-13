@@ -1,0 +1,254 @@
+{
+  "checked": 31,
+  "failed": 0,
+  "results": [
+    {
+      "foreground": "text-primary",
+      "background": "page-bg",
+      "use": "text",
+      "ratio": 14.21,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-primary",
+      "background": "card-bg",
+      "use": "text",
+      "ratio": 11.8,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-primary",
+      "background": "input-bg",
+      "use": "text",
+      "ratio": 9.52,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-primary",
+      "background": "surface-hover",
+      "use": "text",
+      "ratio": 9.95,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-primary",
+      "background": "primary",
+      "use": "text",
+      "ratio": 9.79,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-primary",
+      "background": "primary-hover",
+      "use": "text",
+      "ratio": 7.97,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-primary",
+      "background": "danger",
+      "use": "text",
+      "ratio": 7.55,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-primary",
+      "background": "danger-hover",
+      "use": "text",
+      "ratio": 6.53,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-secondary",
+      "background": "page-bg",
+      "use": "text",
+      "ratio": 11.22,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-secondary",
+      "background": "card-bg",
+      "use": "text",
+      "ratio": 9.32,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-secondary",
+      "background": "input-bg",
+      "use": "text",
+      "ratio": 7.52,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-secondary",
+      "background": "surface-hover",
+      "use": "text",
+      "ratio": 7.86,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-muted",
+      "background": "page-bg",
+      "use": "text",
+      "ratio": 10.52,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-muted",
+      "background": "card-bg",
+      "use": "text",
+      "ratio": 8.73,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-muted",
+      "background": "input-bg",
+      "use": "text",
+      "ratio": 7.05,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "text-muted",
+      "background": "surface-hover",
+      "use": "text",
+      "ratio": 7.36,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link",
+      "background": "page-bg",
+      "use": "link text",
+      "ratio": 10.87,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link",
+      "background": "card-bg",
+      "use": "link text",
+      "ratio": 9.02,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link",
+      "background": "input-bg",
+      "use": "link text",
+      "ratio": 7.28,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link",
+      "background": "surface-hover",
+      "use": "link text",
+      "ratio": 7.61,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "danger-text",
+      "background": "page-bg",
+      "use": "error text",
+      "ratio": 8.36,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "danger-text",
+      "background": "card-bg",
+      "use": "error text",
+      "ratio": 6.94,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "danger-text",
+      "background": "input-bg",
+      "use": "error text",
+      "ratio": 5.6,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "border",
+      "background": "page-bg",
+      "use": "control borders",
+      "ratio": 4.74,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "foreground": "border",
+      "background": "card-bg",
+      "use": "control borders",
+      "ratio": 3.94,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "foreground": "border",
+      "background": "input-bg",
+      "use": "control borders",
+      "ratio": 3.18,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "page-bg",
+      "use": "focus ring and chart lines",
+      "ratio": 5.44,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "card-bg",
+      "use": "focus ring and chart lines",
+      "ratio": 4.52,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "input-bg",
+      "use": "focus ring and chart lines",
+      "ratio": 3.64,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "foreground": "accent",
+      "background": "card-bg",
+      "use": "chart lines and progress fill",
+      "ratio": 4.52,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "foreground": "danger-text",
+      "background": "card-bg",
+      "use": "chart target line",
+      "ratio": 6.94,
+      "minimum": 3,
+      "pass": true
+    }
+  ]
+}

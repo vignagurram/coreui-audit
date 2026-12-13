@@ -1,0 +1,231 @@
+@use '../../scss/design-tokens' as tokens;
+
+/* =========================
+   BUTTONS
+========================= */
+
+.app-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid transparent;
+  border-radius: tokens.$button-radius;
+  font-family: tokens.$font-family-base;
+  font-size: tokens.$button-font-size;
+  font-weight: tokens.$font-weight-semibold;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.app-button--small {
+  min-height: tokens.$button-height-sm;
+  padding: 6px 12px;
+}
+
+.app-button--medium {
+  min-height: tokens.$button-height-md;
+  padding: 10px 16px;
+}
+
+.app-button--large {
+  min-height: tokens.$button-height-lg;
+  padding: 12px 20px;
+}
+
+.app-button--primary {
+  background: tokens.$color-primary;
+  color: tokens.$color-text-primary;
+}
+
+.app-button--primary:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+
+.app-button--secondary {
+  background: tokens.$color-input-bg;
+  color: tokens.$color-text-primary;
+  border-color: tokens.$color-border;
+}
+
+.app-button--danger {
+  background: tokens.$color-danger;
+  color: tokens.$color-text-primary;
+}
+
+.app-button--outline {
+  background: transparent;
+  color: tokens.$color-text-primary;
+  border-color: tokens.$color-border;
+}
+
+.app-button:focus-visible,
+.app-input:focus-visible {
+  outline: tokens.$focus-outline-width solid tokens.$color-focus;
+  outline-offset: tokens.$focus-outline-offset;
+}
+
+.app-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.app-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: tokens.$spacing-2;
+  margin-bottom: tokens.$spacing-4;
+}
+
+.app-input-label {
+  color: tokens.$color-text-primary;
+  font-family: tokens.$font-family-base;
+  font-size: tokens.$font-size-sm;
+  font-weight: tokens.$font-weight-medium;
+}
+
+.app-input {
+  width: 100%;
+  min-height: tokens.$input-height;
+  padding: 10px 12px;
+  box-sizing: border-box;
+  background: tokens.$color-input-bg;
+  color: tokens.$color-text-primary;
+  border: tokens.$input-border-width solid tokens.$color-border;
+  border-radius: tokens.$input-radius;
+  font-family: tokens.$font-family-base;
+  font-size: tokens.$font-size-base;
+}
+
+.app-input::placeholder {
+  color: tokens.$color-text-muted;
+  opacity: 1;
+}
+
+.app-input:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.app-input--error {
+  border-color: tokens.$color-danger;
+}
+
+.app-input-error {
+  margin: 0;
+  color: #ffb4b4;
+  font-size: tokens.$font-size-sm;
+}
+
+.app-input-hint {
+  margin: 0;
+  color: tokens.$color-text-secondary;
+  font-size: tokens.$font-size-sm;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.app-card {
+  background: tokens.$color-card-bg;
+  color: tokens.$color-text-primary;
+  border: 1px solid tokens.$color-border;
+  border-radius: tokens.$card-radius;
+  overflow: hidden;
+}
+
+.app-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: tokens.$spacing-4;
+  padding: tokens.$spacing-4 tokens.$spacing-6;
+  border-bottom: 1px solid tokens.$color-border;
+}
+
+.app-card-title {
+  margin: 0;
+  font-family: tokens.$font-family-base;
+  font-size: tokens.$font-size-lg;
+  font-weight: tokens.$font-weight-semibold;
+}
+
+.app-card-subtitle {
+  margin: 4px 0 0;
+  color: tokens.$color-text-secondary;
+  font-size: tokens.$font-size-sm;
+}
+
+.app-card-body {
+  padding: tokens.$card-padding;
+}
+
+.app-card-footer {
+  padding: tokens.$spacing-4 tokens.$spacing-6;
+  border-top: 1px solid tokens.$color-border;
+}
+
+.app-card-actions {
+  display: flex;
+  align-items: center;
+  gap: tokens.$spacing-2;
+}
+
+/* =========================
+   TABLES
+========================= */
+
+.app-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.app-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: tokens.$color-text-primary;
+  font-family: tokens.$font-family-base;
+  font-size: tokens.$font-size-sm;
+}
+
+.app-table th {
+  padding: tokens.$spacing-3 tokens.$spacing-4;
+  background: tokens.$color-page-bg;
+  color: tokens.$color-text-primary;
+  text-align: left;
+  font-weight: tokens.$font-weight-semibold;
+  border-bottom: 1px solid tokens.$color-border;
+}
+
+.app-table td {
+  padding: tokens.$spacing-3 tokens.$spacing-4;
+  border-bottom: 1px solid tokens.$color-border;
+}
+
+.app-table tbody tr {
+  background: tokens.$color-card-bg;
+  transition: background-color 0.2s ease;
+}
+
+.app-table tbody tr:hover {
+  background: tokens.$color-input-bg;
+}
+
+.app-table tbody tr:last-child td {
+  border-bottom: none;
+}
+/* Dashboard stat widgets — place in design-system.scss */
+.cehpoint-widgets .card {
+  background-color: tokens.$color-card-bg !important;
+  color: tokens.$color-text-primary !important;
+  border: 1px solid tokens.$color-border;
+  border-radius: tokens.$radius-lg;
+  box-shadow: none;
+}

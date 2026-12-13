@@ -1,0 +1,37 @@
+.ds-card {
+  padding: var(--ds-card-padding);
+  border: 1px solid var(--ds-color-input-bg);
+  border-radius: var(--ds-card-radius);
+  background: var(--ds-color-card-bg);
+}
+
+.ds-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--ds-space-4);
+  margin-bottom: var(--ds-space-6);
+}
+
+.ds-root .ds-card__title {
+  font-size: var(--ds-font-size-xl);
+  font-weight: var(--ds-font-weight-semibold);
+  line-height: var(--ds-line-height-tight);
+}
+
+.ds-card__description {
+  margin-top: var(--ds-space-2);
+  font-size: var(--ds-font-size-sm);
+  color: var(--ds-color-text-secondary);
+}
+
+.ds-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-space-3);
+}
+
+.ds-card--narrow {
+  max-width: var(--ds-form-max);
+}

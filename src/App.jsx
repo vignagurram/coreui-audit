@@ -93,6 +93,7 @@ const App = () => {
         }
       >
         <Routes>
+          <Route path="/login" name="Sign In" element={<Login />} />
           <Route exact path="/authentication/login" name="Login Page" element={<Login />} />
           <Route
             exact

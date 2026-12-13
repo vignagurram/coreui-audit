@@ -1,0 +1,26 @@
+.ds-dl {
+  display: flex;
+  flex-direction: column;
+}
+
+.ds-dl__row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--ds-space-2) var(--ds-space-6);
+  padding: var(--ds-space-3) 0;
+  border-bottom: 1px solid var(--ds-color-input-bg);
+  font-size: var(--ds-font-size-sm);
+}
+
+.ds-dl__row:last-child {
+  border-bottom: 0;
+}
+
+.ds-dl__label {
+  color: var(--ds-color-text-secondary);
+}
+
+.ds-dl__value {
+  font-weight: var(--ds-font-weight-medium);
+}

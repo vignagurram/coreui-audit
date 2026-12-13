@@ -1,0 +1,4 @@
+name,email,role,team,country,status,lastActive,storageUsed
+Elena Petrova,elena.petrova@example.com,Editor,Design,Poland,Active,2026-12-02,41
+Marcus Bell,marcus.bell@example.com,Viewer,Support,Canada,Invited,,0
+"Okafor, Chidi",chidi.okafor@example.com,Admin,Engineering,United Kingdom,Active,2026-12-09,67
